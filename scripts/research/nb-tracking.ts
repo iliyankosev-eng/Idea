@@ -9,7 +9,7 @@ import { completeSessions, loadCalendar, toSessions } from "../../src/intraday/s
 
 const D = "data/branch", dates = process.argv.slice(2);
 const cal = loadCalendar(`${D}/daily/alpaca/calendar.csv`);
-const ss = completeSessions(toSessions(loadMinuteBars(D, "QQQ", "2026-08", "2026-11", "alpaca"), cal), cal).kept;
+const ss = completeSessions(toSessions(loadMinuteBars(D, "QQQ", "2026-08", [...process.argv.slice(2)].sort().at(-1)!.slice(0, 7), "alpaca")  // up to the month of the last day asked, cal), cal).kept;
 const out: string[] = ["# Noise band: live bot vs backtest replay", "", `Days: ${dates.join(", ")} (SIP minute bars available up to ${ss.at(-1)!.date}).`, ""];
 out.push("| Day | Checks | Same decision | Live trades | Live $ | Live % of NB capital | Backtest % (same rules, no costs) | Backtest – live |", "| --- | --- | --- | --- | --- | --- | --- | --- |");
 let sumLive = 0, sumBt = 0;
