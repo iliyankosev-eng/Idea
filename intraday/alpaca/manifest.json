@@ -649,6 +649,11 @@
   "days": 22,
   "droppedOutside": 10097
  },
+ "AAPL/1m/2026-11": {
+  "rows": 7747,
+  "days": 20,
+  "droppedOutside": 9540
+ },
  "AMD/1m/2016-01": {
   "rows": 7400,
   "days": 19,
@@ -1298,6 +1303,11 @@
   "rows": 8580,
   "days": 22,
   "droppedOutside": 8614
+ },
+ "AMD/1m/2026-11": {
+  "rows": 7791,
+  "days": 20,
+  "droppedOutside": 11065
  },
  "AMZN/1m/2016-01": {
   "rows": 7410,
@@ -1949,6 +1959,11 @@
   "days": 22,
   "droppedOutside": 9443
  },
+ "AMZN/1m/2026-11": {
+  "rows": 7772,
+  "days": 20,
+  "droppedOutside": 10423
+ },
  "BA/1m/2016-01": {
   "rows": 7410,
   "days": 19,
@@ -2598,6 +2613,11 @@
   "rows": 8580,
   "days": 22,
   "droppedOutside": 4155
+ },
+ "BA/1m/2026-11": {
+  "rows": 7660,
+  "days": 20,
+  "droppedOutside": 2871
  },
  "BIL/1m/2016-01": {
   "rows": 3631,
@@ -3249,6 +3269,11 @@
   "days": 22,
   "droppedOutside": 3362
  },
+ "BIL/1m/2026-11": {
+  "rows": 7706,
+  "days": 20,
+  "droppedOutside": 3592
+ },
  "DIA/1m/2016-01": {
   "rows": 7408,
   "days": 19,
@@ -3898,6 +3923,11 @@
   "rows": 8579,
   "days": 22,
   "droppedOutside": 3495
+ },
+ "DIA/1m/2026-11": {
+  "rows": 7653,
+  "days": 20,
+  "droppedOutside": 3638
  },
  "GLD/1m/2016-01": {
   "rows": 7402,
@@ -4549,6 +4579,11 @@
   "days": 22,
   "droppedOutside": 7448
  },
+ "GLD/1m/2026-11": {
+  "rows": 7731,
+  "days": 20,
+  "droppedOutside": 8214
+ },
  "GOOGL/1m/2016-01": {
   "rows": 7388,
   "days": 19,
@@ -5198,6 +5233,11 @@
   "rows": 8580,
   "days": 22,
   "droppedOutside": 10637
+ },
+ "GOOGL/1m/2026-11": {
+  "rows": 7790,
+  "days": 20,
+  "droppedOutside": 10850
  },
  "INTC/1m/2016-01": {
   "rows": 7410,
@@ -5849,6 +5889,11 @@
   "days": 22,
   "droppedOutside": 12421
  },
+ "INTC/1m/2026-11": {
+  "rows": 7793,
+  "days": 20,
+  "droppedOutside": 11135
+ },
  "IWM/1m/2016-01": {
   "rows": 7410,
   "days": 19,
@@ -6498,6 +6543,11 @@
   "rows": 8580,
   "days": 22,
   "droppedOutside": 8992
+ },
+ "IWM/1m/2026-11": {
+  "rows": 7747,
+  "days": 20,
+  "droppedOutside": 7607
  },
  "META/1m/2016-01": {
   "rows": 7410,
@@ -7149,6 +7199,11 @@
   "days": 22,
   "droppedOutside": 9612
  },
+ "META/1m/2026-11": {
+  "rows": 7751,
+  "days": 20,
+  "droppedOutside": 8731
+ },
  "MSFT/1m/2016-01": {
   "rows": 7410,
   "days": 19,
@@ -7798,6 +7853,11 @@
   "rows": 8580,
   "days": 22,
   "droppedOutside": 8568
+ },
+ "MSFT/1m/2026-11": {
+  "rows": 7738,
+  "days": 20,
+  "droppedOutside": 8546
  },
  "NVDA/1m/2016-01": {
   "rows": 7410,
@@ -8449,6 +8509,11 @@
   "days": 22,
   "droppedOutside": 12226
  },
+ "NVDA/1m/2026-11": {
+  "rows": 7800,
+  "days": 20,
+  "droppedOutside": 11196
+ },
  "PFE/1m/2016-01": {
   "rows": 7410,
   "days": 19,
@@ -9098,6 +9163,11 @@
   "rows": 8580,
   "days": 22,
   "droppedOutside": 3818
+ },
+ "PFE/1m/2026-11": {
+  "rows": 7665,
+  "days": 20,
+  "droppedOutside": 4492
  },
  "QQQ/1m/2016-01": {
   "rows": 7410,
@@ -9749,6 +9819,11 @@
   "days": 22,
   "droppedOutside": 11973
  },
+ "QQQ/1m/2026-11": {
+  "rows": 7797,
+  "days": 20,
+  "droppedOutside": 11136
+ },
  "QQQ/pm/2016-01": {
   "days": 19
  },
@@ -10138,6 +10213,9 @@
  },
  "QQQ/pm/2026-10": {
   "days": 22
+ },
+ "QQQ/pm/2026-11": {
+  "days": 20
  },
  "SLV/1m/2016-01": {
   "rows": 7232,
@@ -10789,6 +10867,11 @@
   "days": 22,
   "droppedOutside": 9203
  },
+ "SLV/1m/2026-11": {
+  "rows": 7766,
+  "days": 20,
+  "droppedOutside": 9478
+ },
  "SPY/1m/2016-01": {
   "rows": 7410,
   "days": 19,
@@ -11439,6 +11522,11 @@
   "days": 22,
   "droppedOutside": 11167
  },
+ "SPY/1m/2026-11": {
+  "rows": 7798,
+  "days": 20,
+  "droppedOutside": 10745
+ },
  "SPY/pm/2016-01": {
   "days": 19
  },
@@ -11828,6 +11916,9 @@
  },
  "SPY/pm/2026-10": {
   "days": 22
+ },
+ "SPY/pm/2026-11": {
+  "days": 20
  },
  "TSLA/1m/2016-01": {
   "rows": 7404,
@@ -12479,6 +12570,11 @@
   "days": 22,
   "droppedOutside": 11744
  },
+ "TSLA/1m/2026-11": {
+  "rows": 7795,
+  "days": 20,
+  "droppedOutside": 10750
+ },
  "XOM/1m/2016-01": {
   "rows": 7410,
   "days": 19,
@@ -13128,5 +13224,10 @@
   "rows": 8579,
   "days": 22,
   "droppedOutside": 2099
+ },
+ "XOM/1m/2026-11": {
+  "rows": 7670,
+  "days": 20,
+  "droppedOutside": 1955
  }
 }
