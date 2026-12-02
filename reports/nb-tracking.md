@@ -1,6 +1,6 @@
 # Noise band: live bot vs backtest replay
 
-Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30 (SIP minute bars available up to 2026-11-30).
+Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01 (SIP minute bars available up to 2026-12-01).
 
 | Day | Checks | Same decision | Live trades | Live $ | Live % of NB capital | Backtest % (same rules, no costs) | Backtest – live |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15,9 +15,10 @@ Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 20
 | 2026-11-24 | 11 | 11/11 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
 | 2026-11-25 | 11 | 11/11 | 1 | -27 | -0.11% | -0.01% | 0.10 pts |
 | 2026-11-30 | 12 | 12/12 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
+| 2026-12-01 | 12 | 12/12 | 1 | -108 | -0.43% | -0.44% | -0.02 pts |
 
-Total: live 2.38% of NB capital, backtest replay 2.40% (before costs).
-Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.5 bp over 14 orders.
+Total: live 1.96% of NB capital, backtest replay 1.96% (before costs).
+Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.5 bp over 16 orders.
 
 Notes (20.11.2026):
 - 58 of 59 checks gave the same decision. The one difference (16.11 15:00): the bot saw QQQ at 664.08 at 15:00:02, 4 cents above the
@@ -59,3 +60,10 @@ Notes (01.12.2026, rerun with 30.11):
 - 30.11: 12/12 checks identical, flat all day in both. 12-30.11: 110 of 112 checks identical.
 - The script now loads minute files up to the month of the last day asked (it stopped at 2026-11 before), so December
   days work.
+
+Notes (02.12.2026, rerun with 1.12):
+- 1.12: 12/12 checks identical; the one trade (long 10:00, out 10:30) -0.43% live vs -0.44% replay.
+- 12.11-1.12: 122 of 124 checks identical; live +1.96% vs replay +1.96% of NB capital.
+- Correction: the 01.12 change to this script had an inline comment that swallowed the end of the line, so the second
+  run that day failed silently and the report kept the numbers of the first (valid) run. Fixed (comment on its own
+  line) and the exit code is now checked.
