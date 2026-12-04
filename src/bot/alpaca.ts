@@ -45,7 +45,7 @@ export class Alpaca {
   openOrders() { return this.req(PAPER, "/v2/orders?status=open&limit=100"); }
   /** Non-trade account activities (dividends, fees, ...) since `afterIso`, newest first, up to 100. Read-only.
    *  Fills are excluded by the API filter: with them in the page, 100 entries ran out before recent dividends. */
-  activities(afterIso: string) { return this.req(PAPER, `/v2/account/activities?activity_types=DIV,DIVNRA,DIVCGL,DIVCGS,FEE,INT,CSD,CSW,JNLC,JNLS,MA,SSO,SSP,REORG&after=${afterIso}&direction=desc&page_size=100`); }
+  activities(afterIso: string) { return this.req(PAPER, `/v2/account/activities?activity_types=DIV,DIVNRA,DIVCGL,DIVCGS,FEE,INT,CSD,CSW,JNLC,JNLS&after=${afterIso}&direction=desc&page_size=100`); }
   async position(sym: string): Promise<{ qty: string; side: string } | null> {
     try { return await this.req(PAPER, `/v2/positions/${sym}`); } catch (e) { if (String(e).includes("HTTP 404")) return null; throw e; }
   }
