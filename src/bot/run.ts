@@ -102,7 +102,7 @@ async function main() {
       const open = (await api.openOrders()) as { symbol: string; side: string; type: string; qty: string; status: string; time_in_force: string; client_order_id: string }[];
       log(`open orders: ${open.length ? open.map((o) => `${o.symbol} ${o.side} ${o.qty} ${o.type}/${o.time_in_force} ${o.status} (${o.client_order_id})`).join(", ") : "none"}`);
       type A = { activity_type: string; date?: string; transaction_time?: string; net_amount?: string; description?: string; symbol?: string };
-      const acts = ((await api.activities(new Date(Date.now() - 30 * 86400_000).toISOString())) as A[]).filter((x) => x.activity_type !== "FILL");
+      const acts = ((await api.activities(new Date(Date.now() - 30 * 86400_000).toISOString())) as A[]).filter((x) => x.activity_type !== "FILL").reverse();
       for (const x of acts) log(`activity ${x.date ?? x.transaction_time} ${x.activity_type} ${x.net_amount ?? ""}${x.symbol ? " " + x.symbol : ""}${x.description ? " (" + x.description.replace(/ by \S+$/, "") + ")" : ""}`);
       if (!acts.length) log("activity: no non-trade activities in the last 30 days");
     } catch (e) { log(`paper account not readable with these keys: ${e}`); }

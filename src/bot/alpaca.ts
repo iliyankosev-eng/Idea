@@ -43,8 +43,9 @@ export class Alpaca {
   orderByClientId(id: string) { return this.req(PAPER, `/v2/orders:by_client_order_id?client_order_id=${encodeURIComponent(id)}`); }
   /** Open orders (read-only). */
   openOrders() { return this.req(PAPER, "/v2/orders?status=open&limit=100"); }
-  /** Account activities since `afterIso` (oldest first, up to 100). Read-only. */
-  activities(afterIso: string) { return this.req(PAPER, `/v2/account/activities?after=${afterIso}&direction=asc&page_size=100`); }
+  /** Non-trade account activities (dividends, fees, ...) since `afterIso`, newest first, up to 100. Read-only.
+   *  Fills are excluded by the API filter: with them in the page, 100 entries ran out before recent dividends. */
+  activities(afterIso: string) { return this.req(PAPER, `/v2/account/activities?activity_types=DIV,DIVNRA,DIVCGL,DIVCGS,FEE,INT,CSD,CSW,JNLC,JNLS,MA,SSO,SSP,REORG&after=${afterIso}&direction=desc&page_size=100`); }
   async position(sym: string): Promise<{ qty: string; side: string } | null> {
     try { return await this.req(PAPER, `/v2/positions/${sym}`); } catch (e) { if (String(e).includes("HTTP 404")) return null; throw e; }
   }
