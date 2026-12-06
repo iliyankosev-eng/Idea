@@ -1,12 +1,12 @@
-2026-12-05T14:31:20.570Z
-coinmetrics btc: 5984 days, 2010-07-18 .. 2026-12-04
-coinmetrics eth: 4137 days, 2015-08-08 .. 2026-12-04
-coinmetrics ltc: 4996 days, 2013-04-01 .. 2026-12-04
-coinmetrics xrp: 4495 days, 2014-08-15 .. 2026-12-04
-coinmetrics doge: 4699 days, 2014-01-23 .. 2026-12-04
-coinmetrics ada: 3291 days, 2017-12-01 .. 2026-12-04
-coinmetrics bnb: 3430 days, 2017-07-15 .. 2026-12-04
-coinmetrics sol: 2430 days, 2020-04-10 .. 2026-12-04
+2026-12-06T14:32:21.696Z
+coinmetrics btc: 5985 days, 2010-07-18 .. 2026-12-05
+coinmetrics eth: 4138 days, 2015-08-08 .. 2026-12-05
+coinmetrics ltc: 4997 days, 2013-04-01 .. 2026-12-05
+coinmetrics xrp: 4496 days, 2014-08-15 .. 2026-12-05
+coinmetrics doge: 4700 days, 2014-01-23 .. 2026-12-05
+coinmetrics ada: 3292 days, 2017-12-01 .. 2026-12-05
+coinmetrics bnb: 3431 days, 2017-07-15 .. 2026-12-05
+coinmetrics sol: 2431 days, 2020-04-10 .. 2026-12-05
 fred DGS10: 16938 rows, last 2026-12-03
 fred DTB3: 19024 rows, last 2026-12-03
 yahoo GLD: 5546 days, 2004-11-18 .. 2026-12-04, 0 empty skipped
