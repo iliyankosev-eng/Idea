@@ -1,6 +1,6 @@
 # Noise band: live bot vs backtest replay
 
-Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03 (SIP minute bars available up to 2026-12-03).
+Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04 (SIP minute bars available up to 2026-12-04).
 
 | Day | Checks | Same decision | Live trades | Live $ | Live % of NB capital | Backtest % (same rules, no costs) | Backtest – live |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18,9 +18,10 @@ Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 20
 | 2026-12-01 | 12 | 12/12 | 1 | -108 | -0.43% | -0.44% | -0.02 pts |
 | 2026-12-02 | 12 | 12/12 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
 | 2026-12-03 | 12 | 12/12 | 1 | 18 | 0.07% | 0.10% | 0.03 pts |
+| 2026-12-04 | 12 | 12/12 | 1 | -4 | -0.02% | -0.01% | 0.01 pts |
 
-Total: live 2.03% of NB capital, backtest replay 2.06% (before costs).
-Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.5 bp over 18 orders.
+Total: live 2.01% of NB capital, backtest replay 2.05% (before costs).
+Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.4 bp over 20 orders.
 
 Notes (20.11.2026):
 - 58 of 59 checks gave the same decision. The one difference (16.11 15:00): the bot saw QQQ at 664.08 at 15:00:02, 4 cents above the
@@ -76,3 +77,8 @@ Notes (03.12.2026, rerun with 2.12):
 Notes (04.12.2026, rerun with 3.12):
 - 3.12: 12/12 checks identical; the trade (long 11:30, out 13:00) +0.07% live vs +0.10% replay.
 - 12.11-3.12: 146 of 148 checks identical; live +2.03% vs replay +2.06% of NB capital.
+
+Notes (07.12.2026, rerun with 4.12):
+- 4.12: 12/12 checks identical; the short (10:30-11:00) -0.02% live vs -0.01% replay. 12.11-4.12: 158 of 160 identical.
+- 7.12: the 14:30 check run was created by GitHub but stayed "queued" and never started (checks at 14:00 and 15:00 were
+  flat, QQQ ~642 between the bands 639/662). Replay 7.12 when its minute bars arrive.
