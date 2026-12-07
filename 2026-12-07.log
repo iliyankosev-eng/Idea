@@ -8,3 +8,6 @@
 2026-12-07T14:50:49.900Z [open] start, PAPER trading
 2026-12-07T14:50:49.983Z [open] session 09:30-16:00; equity 101457.16, high-water 104121.49
 2026-12-07T14:50:49.984Z [open] not the open window (New York 09:50), exit
+2026-12-07T14:58:15.348Z [nb] start, PAPER trading
+2026-12-07T14:58:15.546Z [nb] session 09:30-16:00; equity 101452.88, high-water 104121.49
+2026-12-07T15:00:02.468Z [nb] NB 10:00: {"want":0,"price":645.24,"ub":657.33,"lb":644,"vwap":645.14,"lev":0.69,"qty":65,"days":14}; QQQM position 0 -> orders []
