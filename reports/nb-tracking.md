@@ -1,6 +1,6 @@
 # Noise band: live bot vs backtest replay
 
-Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04 (SIP minute bars available up to 2026-12-04).
+Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07 (SIP minute bars available up to 2026-12-07).
 
 | Day | Checks | Same decision | Live trades | Live $ | Live % of NB capital | Backtest % (same rules, no costs) | Backtest – live |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 20
 | 2026-12-02 | 12 | 12/12 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
 | 2026-12-03 | 12 | 12/12 | 1 | 18 | 0.07% | 0.10% | 0.03 pts |
 | 2026-12-04 | 12 | 12/12 | 1 | -4 | -0.02% | -0.01% | 0.01 pts |
+| 2026-12-07 | 11 | 11/11 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
 
 Total: live 2.01% of NB capital, backtest replay 2.05% (before costs).
 Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.4 bp over 20 orders.
@@ -82,3 +83,7 @@ Notes (07.12.2026, rerun with 4.12):
 - 4.12: 12/12 checks identical; the short (10:30-11:00) -0.02% live vs -0.01% replay. 12.11-4.12: 158 of 160 identical.
 - 7.12: the 14:30 check run was created by GitHub but stayed "queued" and never started (checks at 14:00 and 15:00 were
   flat, QQQ ~642 between the bands 639/662). Replay 7.12 when its minute bars arrive.
+
+Notes (08.12.2026, rerun with 7.12):
+- 7.12: 11/11 checks identical; the replay walks all 12 checks incl. the 14:30 one that never ran and stays flat all
+  day (0.00%), so the stuck run cost nothing. 12.11-7.12: 169 of 171 identical.
