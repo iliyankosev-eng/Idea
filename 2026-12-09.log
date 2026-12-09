@@ -7,3 +7,7 @@
 2026-12-09T14:48:16.971Z [open] start, PAPER trading
 2026-12-09T14:48:17.113Z [open] session 09:30-16:00; equity 101195.55, high-water 104121.49
 2026-12-09T14:48:17.448Z [open] FOMC statement day -> DT3 skipped (rule from reports/dt6.md)
+2026-12-09T14:58:18.945Z [nb] start, PAPER trading
+2026-12-09T14:58:19.477Z [nb] session 09:30-16:00; equity 101192.77, high-water 104121.49
+2026-12-09T15:00:02.624Z [nb] NB 10:00: {"want":1,"price":653.43,"ub":652.34,"lb":644.01,"vwap":651.61,"lev":0.7,"qty":65,"days":14}; QQQM position 0 -> orders [65]
+2026-12-09T15:00:02.624Z [nb] ORDER {"symbol":"QQQM","qty":"65","side":"buy","type":"market","time_in_force":"day","client_order_id":"nb-2026-12-09-1000-0"}
