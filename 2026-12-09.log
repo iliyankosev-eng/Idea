@@ -1,3 +1,6 @@
 2026-12-09T14:28:19.391Z [nb] start, PAPER trading
 2026-12-09T14:28:19.707Z [nb] session 09:30-16:00; equity 101198.27, high-water 104121.49
 2026-12-09T14:28:19.708Z [nb] not a noise-band check time (New York 09:28), exit
+2026-12-09T14:45:23.734Z [open] start, PAPER trading
+2026-12-09T14:45:23.980Z [open] session 09:30-16:00; equity 101198.33, high-water 104121.49
+2026-12-09T14:45:25.665Z [open] FOMC statement day -> DT3 skipped (rule from reports/dt6.md)
