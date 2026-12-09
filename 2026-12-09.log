@@ -45,3 +45,9 @@
 2026-12-09T20:28:17.685Z [nb] start, PAPER trading
 2026-12-09T20:28:17.828Z [nb] session 09:30-16:00; equity 101147.51, high-water 104121.49
 2026-12-09T20:30:02.341Z [nb] NB 15:30: {"want":0,"price":643.975,"ub":658.3,"lb":638.08,"vwap":650.26,"lev":0.7,"qty":66,"days":14}; QQQM position 0 -> orders []
+2026-12-09T20:50:21.754Z [close] start, PAPER trading
+2026-12-09T20:50:22.060Z [close] session 09:30-16:00; equity 101146.06, high-water 104121.49
+2026-12-09T20:55:00.709Z [close] no QQQ position to close
+2026-12-09T20:55:00.842Z [close] no QQQM position to close
+2026-12-09T20:55:01.002Z [close] DT8: 289 daily closes (last 2026-12-08), SPY now 723.19, in position false, decision none
+2026-12-09T20:55:01.048Z [close] BIL: price 91.465, held 556, target 552, order 0
