@@ -1,6 +1,6 @@
 # Noise band: live bot vs backtest replay
 
-Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07, 2026-12-08 (SIP minute bars available up to 2026-12-08).
+Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09 (SIP minute bars available up to 2026-12-09).
 
 | Day | Checks | Same decision | Live trades | Live $ | Live % of NB capital | Backtest % (same rules, no costs) | Backtest – live |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21,9 +21,10 @@ Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 20
 | 2026-12-04 | 12 | 12/12 | 1 | -4 | -0.02% | -0.01% | 0.01 pts |
 | 2026-12-07 | 11 | 11/11 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
 | 2026-12-08 | 12 | 12/12 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
+| 2026-12-09 | 12 | 12/12 | 1 | -48 | -0.19% | -0.13% | 0.06 pts |
 
-Total: live 2.01% of NB capital, backtest replay 2.05% (before costs).
-Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.4 bp over 20 orders.
+Total: live 1.82% of NB capital, backtest replay 1.92% (before costs).
+Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.4 bp over 22 orders.
 
 Notes (20.11.2026):
 - 58 of 59 checks gave the same decision. The one difference (16.11 15:00): the bot saw QQQ at 664.08 at 15:00:02, 4 cents above the
@@ -91,3 +92,7 @@ Notes (08.12.2026, rerun with 7.12):
 
 Notes (09.12.2026, rerun with 8.12):
 - 8.12: 12/12 checks identical, flat all day in both. 12.11-8.12: 181 of 183 identical.
+
+Notes (10.12.2026, rerun with 9.12):
+- 9.12: 12/12 checks identical; the long (10:00-10:30) -0.19% live vs -0.13% replay (fills a bit worse than minute
+  opens). 12.11-9.12: 193 of 195 identical; live +1.82% vs replay +1.92% of NB capital.
