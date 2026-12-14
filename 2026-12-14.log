@@ -117,3 +117,7 @@
 2026-12-14T15:47:24.731Z [check] asset QQQM: tradable true, shortable true, easy to borrow true, marginable true
 2026-12-14T15:47:24.770Z [check] asset BIL: tradable true, shortable true, easy to borrow true, marginable true
 2026-12-14T15:47:26.257Z [check] NB now (check 10:30): {"want":0,"price":646.845,"ub":644.59,"lb":637.38,"vwap":647.43,"lev":0.79,"qty":74,"days":14}
+2026-12-14T15:58:22.820Z [nb] start, PAPER trading
+2026-12-14T15:58:23.413Z [nb] session 09:30-16:00; equity 100917.33, high-water 104121.49
+2026-12-14T16:00:02.407Z [nb] NB 11:00: {"want":0,"price":645.395,"ub":645.82,"lb":636.15,"vwap":647.3,"lev":0.79,"qty":75,"days":14}; QQQM position 75 -> orders [-75]
+2026-12-14T16:00:02.407Z [nb] ORDER {"symbol":"QQQM","qty":"75","side":"sell","type":"market","time_in_force":"day","client_order_id":"nb-2026-12-14-1100-0"}
