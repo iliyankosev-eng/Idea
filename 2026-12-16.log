@@ -1,3 +1,7 @@
 2026-12-16T14:28:19.503Z [nb] start, PAPER trading
 2026-12-16T14:28:20.254Z [nb] session 09:30-16:00; equity 101165.58, high-water 104121.49
 2026-12-16T14:28:20.254Z [nb] not a noise-band check time (New York 09:28), exit
+2026-12-16T14:45:21.920Z [open] start, PAPER trading
+2026-12-16T14:45:22.122Z [open] session 09:30-16:00; equity 101171.14, high-water 104121.49
+2026-12-16T14:50:35.669Z [open] DT3 data: SIP 09:30-09:34 [[635.36,636.25,634.05,634.44],[634.57,635,634.13,634.6],[634.66,635.72,634.24,635.39],[635.43,636.32,635.32,635.52],[635.62,635.93,635,635.7905]]; IEX bars since 09:35: 15; QQQ now 632.31
+2026-12-16T14:50:35.669Z [open] DT3: no trade, doji first 5 minutes or the price is already beyond the stop
