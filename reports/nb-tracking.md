@@ -1,6 +1,6 @@
 # Noise band: live bot vs backtest replay
 
-Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14, 2026-12-15, 2026-12-16 (SIP minute bars available up to 2026-12-16).
+Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17 (SIP minute bars available up to 2026-12-17).
 
 | Day | Checks | Same decision | Live trades | Live $ | Live % of NB capital | Backtest % (same rules, no costs) | Backtest – live |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -27,9 +27,10 @@ Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 20
 | 2026-12-14 | 12 | 12/12 | 2 | -116 | -0.46% | -0.40% | 0.06 pts |
 | 2026-12-15 | 12 | 12/12 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
 | 2026-12-16 | 12 | 12/12 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
+| 2026-12-17 | 12 | 12/12 | 1 | 392 | 1.54% | 1.33% | -0.20 pts |
 
-Total: live 1.90% of NB capital, backtest replay 2.37% (before costs).
-Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.1 bp over 31 orders.
+Total: live 3.44% of NB capital, backtest replay 3.71% (before costs).
+Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.1 bp over 32 orders.
 
 Notes (20.11.2026):
 - 58 of 59 checks gave the same decision. The one difference (16.11 15:00): the bot saw QQQ at 664.08 at 15:00:02, 4 cents above the
@@ -117,3 +118,8 @@ Notes (16.12.2026, rerun with 15.12):
 
 Notes (17.12.2026, rerun with 16.12):
 - 16.12: 12/12 identical, flat all day in both. 12.11-16.12: 253 of 255 checks identical.
+
+Notes (18.12.2026, rerun with 17.12):
+- 17.12: 12/12 identical; the long held to the close made +1.54% live vs +1.33% replay (live filled better).
+  12.11-17.12: 265 of 267 checks identical; live +3.44% (≈ +3.63% with the 11.12 trade whose fills were never logged)
+  vs replay +3.71% of NB capital.
