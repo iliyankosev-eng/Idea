@@ -1,6 +1,6 @@
 # Noise band: live bot vs backtest replay
 
-Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18 (SIP minute bars available up to 2026-12-18).
+Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21 (SIP minute bars available up to 2026-12-21).
 
 | Day | Checks | Same decision | Live trades | Live $ | Live % of NB capital | Backtest % (same rules, no costs) | Backtest – live |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Days: 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 20
 | 2026-12-16 | 12 | 12/12 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
 | 2026-12-17 | 12 | 12/12 | 1 | 392 | 1.54% | 1.33% | -0.20 pts |
 | 2026-12-18 | 12 | 12/12 | 1 | 131 | 0.51% | 0.47% | -0.04 pts |
+| 2026-12-21 | 12 | 12/12 | 0 | 0 | 0.00% | 0.00% | 0.00 pts |
 
 Total: live 3.95% of NB capital, backtest replay 4.18% (before costs).
 Timing: the bot's decision price (QQQ last trade at HH:MM:00) vs the backtest's execution price (open of minute HH:MM), signed so that positive = worse for the bot: average -0.0 bp over 33 orders.
@@ -128,3 +129,6 @@ Notes (18.12.2026, rerun with 17.12):
 Notes (21.12.2026, rerun with 18.12):
 - 18.12: 12/12 identical; the long (11:30 to the close) +0.51% live vs +0.47% replay.
   12.11-18.12: 277 of 279 checks identical; live +3.95% (≈ +4.14% with the 11.12 trade) vs replay +4.18% of NB capital.
+
+Notes (22.12.2026, rerun with 21.12):
+- 21.12: 12/12 identical, flat all day in both. 12.11-21.12: 289 of 291 checks identical.
