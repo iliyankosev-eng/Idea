@@ -6,3 +6,6 @@
 2026-12-23T14:50:35.662Z [open] DT3 data: SIP 09:30-09:34 [[668,668.91,666.545,666.545],[666.53,668.01,666.39,668.01],[668.04,668.62,667.85,668.5599],[668.53,668.65,667.85,668],[667.95,668.49,667.9,668.249]]; IEX bars since 09:35: 15; QQQ now 672.64
 2026-12-23T14:50:35.662Z [open] DT3 plan {"side":"buy","qty":40,"stop":666.39,"target":735.14}
 2026-12-23T14:50:35.663Z [open] ORDER {"symbol":"QQQ","qty":"40","side":"buy","type":"market","time_in_force":"day","order_class":"bracket","take_profit":{"limit_price":"735.14"},"stop_loss":{"stop_price":"666.39"},"client_order_id":"dt3-2026-12-23"}
+2026-12-23T14:50:51.393Z [open] start, PAPER trading
+2026-12-23T14:50:51.514Z [open] session 09:30-16:00; equity 101664.55, high-water 104121.49
+2026-12-23T14:50:51.514Z [open] not the open window (New York 09:50), exit
