@@ -133,3 +133,6 @@
 2026-12-24T20:28:41.530Z [nb] start, PAPER trading
 2026-12-24T20:28:41.852Z [nb] session 09:30-13:00; equity 101860.20, high-water 104121.49
 2026-12-24T20:28:41.852Z [nb] early close at 13:00 -> noise band skipped
+2026-12-24T20:50:26.090Z [close] start, PAPER trading
+2026-12-24T20:50:26.191Z [close] session 09:30-13:00; equity 101865.76, high-water 104121.49
+2026-12-24T20:50:26.191Z [close] not the close window (New York 15:50, close 13:00), exit
