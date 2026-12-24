@@ -121,3 +121,6 @@
 2026-12-24T18:31:07.312Z [check] DT8: 289 daily closes (last 2026-12-23), SPY now 740.08, in position false, decision none
 2026-12-24T18:31:07.320Z [check] asset QQQM: tradable true, shortable true, easy to borrow true, marginable true
 2026-12-24T18:31:07.328Z [check] asset BIL: tradable true, shortable true, easy to borrow true, marginable true
+2026-12-24T18:58:27.300Z [nb] start, PAPER trading
+2026-12-24T18:58:27.489Z [nb] session 09:30-13:00; equity 101865.76, high-water 104121.49
+2026-12-24T18:58:27.489Z [nb] early close at 13:00 -> noise band skipped
