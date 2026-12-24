@@ -7,3 +7,6 @@
 2026-12-24T14:48:19.367Z [open] start, PAPER trading
 2026-12-24T14:48:19.603Z [open] session 09:30-13:00; equity 101865.76, high-water 104121.49
 2026-12-24T14:48:20.091Z [open] early close at 13:00 -> DT3 skipped (the close job runs at 15:25 and could not flatten QQQ)
+2026-12-24T14:58:29.259Z [nb] start, PAPER trading
+2026-12-24T14:58:29.731Z [nb] session 09:30-13:00; equity 101860.20, high-water 104121.49
+2026-12-24T14:58:29.731Z [nb] early close at 13:00 -> noise band skipped
