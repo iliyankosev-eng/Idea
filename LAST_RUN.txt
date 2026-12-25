@@ -1,20 +1,20 @@
-2026-12-24T12:38:35.240Z
-coinmetrics btc: 6003 days, 2010-07-18 .. 2026-12-23
-coinmetrics eth: 4156 days, 2015-08-08 .. 2026-12-23
-coinmetrics ltc: 5015 days, 2013-04-01 .. 2026-12-23
-coinmetrics xrp: 4514 days, 2014-08-15 .. 2026-12-23
-coinmetrics doge: 4718 days, 2014-01-23 .. 2026-12-23
-coinmetrics ada: 3310 days, 2017-12-01 .. 2026-12-23
-coinmetrics bnb: 3449 days, 2017-07-15 .. 2026-12-23
-coinmetrics sol: 2449 days, 2020-04-10 .. 2026-12-23
+2026-12-25T12:24:53.214Z
+coinmetrics btc: 6004 days, 2010-07-18 .. 2026-12-24
+coinmetrics eth: 4157 days, 2015-08-08 .. 2026-12-24
+coinmetrics ltc: 5016 days, 2013-04-01 .. 2026-12-24
+coinmetrics xrp: 4515 days, 2014-08-15 .. 2026-12-24
+coinmetrics doge: 4719 days, 2014-01-23 .. 2026-12-24
+coinmetrics ada: 3311 days, 2017-12-01 .. 2026-12-24
+coinmetrics bnb: 3450 days, 2017-07-15 .. 2026-12-24
+coinmetrics sol: 2450 days, 2020-04-10 .. 2026-12-24
 fred DGS10: 16951 rows, last 2026-12-22
 fred DTB3: 19037 rows, last 2026-12-22
-yahoo GLD: 5559 days, 2004-11-18 .. 2026-12-23, 0 empty skipped
-yahoo SLV: 5197 days, 2006-04-28 .. 2026-12-23, 0 empty skipped
-yahoo SPY: 8534 days, 1993-01-29 .. 2026-12-23, 0 empty skipped
+yahoo GLD: 5560 days, 2004-11-18 .. 2026-12-24, 0 empty skipped
+yahoo SLV: 5198 days, 2006-04-28 .. 2026-12-24, 0 empty skipped
+yahoo SPY: 8535 days, 1993-01-29 .. 2026-12-24, 0 empty skipped
 binance: not available: PAXGUSDT/1m/2020-01, PAXGUSDT/1m/2020-02, PAXGUSDT/1m/2020-03, PAXGUSDT/1m/2020-04, PAXGUSDT/1m/2020-05, PAXGUSDT/1m/2020-06, PAXGUSDT/1m/2020-07
 binance: 0 new months, 242 total; months with missing minutes: BTCUSDT/1m/2020-02: 414; BTCUSDT/1m/2020-03: 128; BTCUSDT/1m/2020-04: 150; BTCUSDT/1m/2020-06: 210; BTCUSDT/1m/2020-11: 60; BTCUSDT/1m/2020-12: 290; BTCUSDT/1m/2021-02: 79; BTCUSDT/1m/2021-03: 90; BTCUSDT/1m/2021-04: 434; BTCUSDT/1m/2021-08: 270; BTCUSDT/1m/2021-09: 120; BTCUSDT/1m/2023-03: 80; ETHUSDT/1m/2020-02: 414; ETHUSDT/1m/2020-03: 128; ETHUSDT/1m/2020-04: 150; ETHUSDT/1m/2020-06: 210; ETHUSDT/1m/2020-11: 60; ETHUSDT/1m/2020-12: 291; ETHUSDT/1m/2021-02: 79; ETHUSDT/1m/2021-03: 90; ETHUSDT/1m/2021-04: 434; ETHUSDT/1m/2021-08: 270; ETHUSDT/1m/2021-09: 120; ETHUSDT/1m/2023-03: 80; PAXGUSDT/1m/2020-08: 39600; PAXGUSDT/1m/2020-11: 60; PAXGUSDT/1m/2020-12: 291; PAXGUSDT/1m/2021-02: 79; PAXGUSDT/1m/2021-03: 90; PAXGUSDT/1m/2021-04: 434; PAXGUSDT/1m/2021-08: 270; PAXGUSDT/1m/2021-09: 120; PAXGUSDT/1m/2023-03: 80
-alpaca calendar: 2760 sessions, 22 early closes
-alpaca SPY 2026-12 (partial): 6630 rows, 17 days
-alpaca QQQ 2026-12 (partial): 6630 rows, 17 days
+alpaca calendar: 2761 sessions, 23 early closes
+alpaca SPY 2026-12 (partial): 6994 rows, 18 days
+alpaca QQQ 2026-12 (partial): 7008 rows, 18 days
 alpaca: 0 new months, 2751 of 2489
