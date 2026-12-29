@@ -12,3 +12,6 @@
 2026-12-29T14:58:23.790Z [nb] start, PAPER trading
 2026-12-29T14:58:24.204Z [nb] session 09:30-16:00; equity 101718.29, high-water 104121.49
 2026-12-29T15:00:02.219Z [nb] NB 10:00: {"want":0,"price":678.68,"ub":682.92,"lb":672.29,"vwap":678.13,"lev":1.09,"qty":99,"days":14}; QQQM position 0 -> orders []
+2026-12-29T15:28:51.723Z [nb] start, PAPER trading
+2026-12-29T15:28:52.054Z [nb] session 09:30-16:00; equity 101702.01, high-water 104121.49
+2026-12-29T15:30:02.198Z [nb] NB 10:30: {"want":0,"price":678.63,"ub":682.39,"lb":672.82,"vwap":678.13,"lev":1.09,"qty":99,"days":14}; QQQM position 0 -> orders []
