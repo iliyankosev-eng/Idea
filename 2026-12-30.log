@@ -58,3 +58,6 @@
 2026-12-30T20:55:31.095Z [close] no QQQM position to close
 2026-12-30T20:55:31.426Z [close] DT8: 288 daily closes (last 2026-12-29), SPY now 730.19, in position false, decision none
 2026-12-30T20:55:31.533Z [close] BIL: price 91.36, held 556, target 555, order 0
+2026-12-30T20:58:44.289Z [nb] start, PAPER trading
+2026-12-30T20:58:44.632Z [nb] session 09:30-16:00; equity 101528.82, high-water 104121.49
+2026-12-30T20:58:44.632Z [nb] not a noise-band check time (New York 15:58), exit
