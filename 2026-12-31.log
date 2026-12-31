@@ -47,3 +47,13 @@
 2026-12-31T20:28:25.093Z [nb] session 09:30-16:00; equity 101787.73, high-water 104121.49
 2026-12-31T20:30:02.024Z [nb] NB 15:30: {"want":0,"price":662.92,"ub":676.4,"lb":661.43,"vwap":661.48,"lev":1.07,"qty":100,"days":13}; QQQM position -99 -> orders [99]
 2026-12-31T20:30:02.024Z [nb] ORDER {"symbol":"QQQM","qty":"99","side":"buy","type":"market","time_in_force":"day","client_order_id":"nb-2026-12-31-1530-0"}
+2026-12-31T20:50:19.044Z [close] start, PAPER trading
+2026-12-31T20:50:19.216Z [close] session 09:30-16:00; equity 101903.68, high-water 104121.49
+2026-12-31T20:55:00.654Z [close] CANCEL 1dd7a039-4b1c-43b1-8dc1-d793c5552832 buy limit
+2026-12-31T20:55:02.710Z [close] CLOSE QQQ
+2026-12-31T20:55:02.774Z [close] QQQ: shares still held for orders (attempt 1 of 6), retrying
+2026-12-31T20:55:02.832Z [close] CANCEL already pending: 1dd7a039-4b1c-43b1-8dc1-d793c5552832 buy limit
+2026-12-31T20:55:06.926Z [close] CLOSE QQQ
+2026-12-31T20:55:07.058Z [close] no QQQM position to close
+2026-12-31T20:55:07.228Z [close] DT8: 288 daily closes (last 2026-12-30), SPY now 723.46, in position false, decision none
+2026-12-31T20:55:07.285Z [close] BIL: price 91.405, held 556, target 557, order 0
